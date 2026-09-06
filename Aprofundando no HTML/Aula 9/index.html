@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dialog</title>
+  </head>
+  <body>
+    <main>
+      <button class="open-pop-up">pop-up</button>
+      <dialog>
+        <div>
+          <img
+            src="https://i.pinimg.com/736x/4e/37/1a/4e371a77a276d5a8726303cbd7ae4958.jpg"
+            alt="Banheiro Pinterest"
+            width="100px"
+          />
+        </div>
+        <p>Imagem de um banheiro pinterest bonito</p>
+        <button class="close-pop-up">close</button>
+      </dialog>
+
+      <script>
+        let close = document.querySelector(".close-pop-up");
+        let open = document.querySelector(".open-pop-up");
+        let pop_up = document.querySelector("dialog");
+
+        open.addEventListener("click", () => {
+          pop_up.showModal();
+        });
+
+        close.addEventListener("click", () => {
+          pop_up.close();
+        });
+      </script>
+    </main>
+  </body>
+</html>

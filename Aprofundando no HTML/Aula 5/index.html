@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Pattern + Regex</title>
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1>Newsletter</h1>
+        <!-- formulário -->
+        <form action="">
+          <div>
+            <label for="nome">Nome</label>
+            <input
+              type="text"
+              name="nome"
+              id="nome"
+              pattern="[a-zA-Z]+"
+              title="Este campo só aceita letras"
+              required
+              placeholder="Nome Completo"
+            />
+          </div>
+          <div>
+            <label for="email">E-mail</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              required
+              placeholder="Melhor E-mail"
+            />
+          </div>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

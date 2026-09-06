@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tags Avançadas - Códigos e Datas</title>
+  </head>
+  <body>
+    <!-- representando JS no HTML -->
+    <code> function () { console.log('Olá, mundo!') } </code>
+
+    <!-- representando JS no HTML com Quebra de Linha -->
+    <pre><code> 
+        function () { 
+            console.log('Olá, mundo!') 
+        } </code></pre>
+
+    <!-- Representação de Variável de Código -->
+    <var>nome</var>
+
+    <!-- Representação de Estilo Terminal-->
+    <p><samp>Bem-Vindo! Login:_</samp></p>
+
+    <!-- Indicação de Teclas (Keyboard)-->
+    <p>
+      O <kbd>SHIFT+A</kbd> aciona o comando personalizado de encapsulamento no
+      VScode
+    </p>
+
+    <!-- Forma Correta de Expressar Data -->
+    <time id="data"></time>
+
+    <!-- O script injeta o conteúdo dinâmico no ID data textContent e dateTime são atributos da Tag <time> -->
+    <script>
+      const hoje = new Date();
+      const elementoData = document.getElementById("data");
+
+      const ano = hoje.getFullYear();
+      const mes = String(hoje.getMonth() + 1).padStart(2, "0");
+      const dia = String(hoje.getDate()).padStart(2, "0");
+
+      elementoData.textContent = `${dia}/${mes}/${ano}`;
+      elementoData.dateTime = `${ano}-${mes}-${dia}`;
+    </script>
+  </body>
+</html>
